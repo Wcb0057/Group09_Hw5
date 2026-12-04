@@ -179,9 +179,9 @@ void Aaron_shoots1(bool& B_alive, bool& C_alive)
         if (show_shots)
             cout << "Aaron is shooting at Charlie...\n";
 
-        shoot_target_result = rand() % 100;
+        shoot_target_result = rand() % 3;
         //cout << "Random number: " << shoot_target_result << endl;
-        if (shoot_target_result < 33)
+        if (shoot_target_result == 0)
         {
             C_alive = false;
             if (show_shots)
@@ -199,9 +199,9 @@ void Aaron_shoots1(bool& B_alive, bool& C_alive)
         if (show_shots)
             cout << "Aaron is shooting at Bob...\n";
 
-        shoot_target_result = rand() % 100;
+        shoot_target_result = rand() % 3;
         //cout << "Random number: " << shoot_target_result << endl;
-        if (shoot_target_result < 33)
+        if (shoot_target_result == 0)
         {
             B_alive = false;
             if (show_shots)
@@ -219,9 +219,9 @@ void Aaron_shoots1(bool& B_alive, bool& C_alive)
         if (show_shots)
             cout << "Aaron is shooting at Charlie...\n";
 
-        shoot_target_result = rand() % 100;
+        shoot_target_result = rand() % 3;
         //cout << "Random number: " << shoot_target_result << endl;
-        if (shoot_target_result < 33)
+        if (shoot_target_result == 0)
         {
             C_alive = false;
             if (show_shots)
